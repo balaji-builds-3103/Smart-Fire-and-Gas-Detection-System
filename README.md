@@ -1,4 +1,4 @@
-
+![Project Banner](Images/project-banner.png)
 # Smart Fire and Gas Leakage Detection System
 
 An embedded systems project based on the STM32L476RG microcontroller.
